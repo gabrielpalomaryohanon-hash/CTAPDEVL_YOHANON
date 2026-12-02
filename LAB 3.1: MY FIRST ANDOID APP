@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    tools:ignore="ExtraText">
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="134dp"
+        android:layout_height="114dp"
+        android:layout_marginStart="133dp"
+        android:layout_marginTop="92dp"
+        android:contentDescription="@string/todo"
+        android:gravity="center"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/nu_logo" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="100dp"
+        android:layout_marginTop="28dp"
+        android:background="#FBFBFB"
+        android:gravity="center"
+        android:text="@string/nu_ordering_system"
+        android:textColor="#3F51B5"
+        android:textSize="23sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageView" />
+
+    <Button
+        android:id="@+id/button"
+        android:layout_width="311dp"
+        android:layout_height="48dp"
+        android:backgroundTint="#3F51B5"
+        android:gravity="center"
+        android:text="@string/btn_login"
+        tools:ignore="HardcodedText,MissingConstraints"
+        tools:layout_editor_absoluteX="50dp"
+        tools:layout_editor_absoluteY="542dp" />
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="302dp"
+        android:layout_height="20dp"
+        android:layout_marginStart="54dp"
+        android:layout_marginTop="26dp"
+        android:gravity="center"
+        android:text="@string/welcome_please_login_and_continue"
+        android:textColor="@color/material_dynamic_neutral40"
+        android:textColorLink="#F2EDED"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView2"
+        tools:ignore="TextSizeCheck" />
+
+    <EditText
+        android:id="@+id/editTextTextEmailAddress"
+        android:layout_width="368dp"
+        android:layout_height="48dp"
+        android:backgroundTint="@color/black"
+        android:ems="10"
+        android:inputType="textEmailAddress"
+        android:autofillHints="username"
+        android:hint="@string/username"
+        android:textColor="@color/material_dynamic_neutral50"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="16dp"
+        tools:layout_editor_absoluteY="408dp" />
+
+    <EditText
+        android:id="@+id/editTextTextPassword"
+        android:layout_width="368dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="24dp"
+        android:ems="10"
+        android:autofillHints="emailAddress|username"
+        android:hint="@string/password"
+        android:inputType="textPassword"
+        android:textColor="@color/material_dynamic_neutral50"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/editTextTextEmailAddress" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
